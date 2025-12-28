@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_62nKi0l6qnA_course_id" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Sejarah Komputer FIXX</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Sejarah_Komputer_FIXX_ORG">
+    <organization identifier="Sejarah_Komputer_FIXX_ORG">
+      <title>Sejarah Komputer FIXX</title>
+      <item identifier="Sejarah_Komputer_FIXX_SCO" isvisible="true" identifierref="__62nKi0l6qnA_course_id_RES">
+        <title>Sejarah Komputer FIXX</title>
+        <adlcp:masteryscore>70</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__62nKi0l6qnA_course_id_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/6XeFKenZsWe_65_DX922_DY922_CX710_CY72.png" />
+      <file href="mobile/6FImj89FK6u_65_DX450_DY450_CX354_CY354.png" />
+      <file href="mobile/6opFXx9xNh7_65_DX936_DY936_CX440_CY735.png" />
+      <file href="mobile/6YOXPRqkfxo_65_DX744_DY744_CX248_CY582.png" />
+      <file href="story_content/5hD5t7siumf_44100_56_1.mp3" />
+      <file href="mobile/6QSiHAFoOaC_65_DX856_DY856_CX673_CY647.png" />
+      <file href="mobile/5vYhqdFs8MD_65_DX1040_DY1040_CX818_CY500.png" />
+      <file href="mobile/6Y3mFqCVjkd_65_DX878_DY878_CX690_CY132.png" />
+      <file href="mobile/6qwNWWnTckG_65_DX1728_DY1728_CX1358_CY849.png" />
+      <file href="mobile/6LjbEZWAGc8_65_DX486_DY486_CX207_CY243.jpg" />
+      <file href="mobile/6dkyFHvkuE6_65_DX540_DY540_CX424_CY344.jpg" />
+      <file href="mobile/6Xod2fFcJMj_65_DX636_DY636_CX318_CY159.jpg" />
+      <file href="mobile/5zIrJV8a2vw_65_DX528_DY528_CX264_CY191.jpg" />
+      <file href="mobile/6FBQWcgC0be_65_DX528_DY528_CX264_CY191.jpg" />
+      <file href="mobile/5rTs0vDxFrX_65_DX548_DY548_CX274_CY184.jpg" />
+      <file href="mobile/6dkyFHvkuE6_65_DX540_DY540_CX379_CY308.jpg" />
+      <file href="mobile/6GgFIw7mIYS_65_DX512_DY512_CX256_CY197.jpg" />
+      <file href="mobile/5k1U2YRgHlO_65_DX434_DY434_CX234_CY215.jpg" />
+      <file href="mobile/5m8r6xJtZK3_65_DX348_DY348_CX220_CY230.jpg" />
+      <file href="mobile/5Vo1yHG807L_65_DX502_DY502_CX395_CY269.jpg" />
+      <file href="mobile/6j2wYs5Os5a_65_DX344_DY344_CX270_CY270.jpg" />
+      <file href="mobile/6IlYJ2zoL79_65_DX550_DY550_CX275_CY183.jpg" />
+      <file href="mobile/5hCNMrCmRrZ_65_DX524_DY524_CX262_CY193.jpg" />
+      <file href="mobile/5nr6Fn9W3wA_65_DX520_DY520_CX260_CY194.jpg" />
+      <file href="mobile/5oPNUIfmpmf_65_DX88_DY88_CX69_CY69.png" />
+      <file href="mobile/68Lg7xt2rXp_65_DX1136_DY1136_CX300_CY893.png" />
+      <file href="mobile/5ayxtR86Kwh_65_DX1920_DY1920_CX1509_CY849.png" />
+      <file href="mobile/5q2ScaNk0X1_65_DX1920_DY1920_CX1509_CY849.png" />
+      <file href="mobile/5fFyRmtRYVS_65_DX1920_DY1920_CX1509_CY849.png" />
+      <file href="mobile/63wJFLiGGe5_65_DX1920_DY1920_CX1509_CY849.png" />
+      <file href="meta.xml" />
+      <file href="story_content/user.js" />
+      <file href="mobile/Slide5X2tgfTZt2M.jpg" />
+      <file href="mobile/Slide5d79v5KQuW7.jpg" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5bgzRYXLPGQ.js" />
+      <file href="html5/data/js/5dm1pb3w7CA.js" />
+      <file href="html5/data/js/5eAbaioywX1.js" />
+      <file href="html5/data/js/5tawkFJhHOe.js" />
+      <file href="html5/data/js/5UmHxFyGxK1.js" />
+      <file href="html5/data/js/5vdL8quhY8M.js" />
+      <file href="html5/data/js/60PILlDn0wl.js" />
+      <file href="html5/data/js/64z5Lva0yt3.js" />
+      <file href="html5/data/js/66BEjsogDyC.js" />
+      <file href="html5/data/js/66iz2lqoV8l.js" />
+      <file href="html5/data/js/66S0Qub0qcV.js" />
+      <file href="html5/data/js/6Abx6on54tX.js" />
+      <file href="html5/data/js/6b4Z1DZyo2A.js" />
+      <file href="html5/data/js/6COZBAya0pa.js" />
+      <file href="html5/data/js/6CyvJJMCZVP.js" />
+      <file href="html5/data/js/6FBzXcRnyK0.js" />
+      <file href="html5/data/js/6FSwjj7SAZk.js" />
+      <file href="html5/data/js/6gETUu9Jorc.js" />
+      <file href="html5/data/js/6lHvs0hujZ6.js" />
+      <file href="html5/data/js/6N2qODL3Dcy.js" />
+      <file href="html5/data/js/6Sc0CThRcBV.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
